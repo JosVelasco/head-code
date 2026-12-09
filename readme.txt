@@ -25,6 +25,10 @@ Head Code adds one field to **Settings › General**. Whatever you put there is 
 
 Head Code started as a pull request for Gutenberg ([#74711](https://github.com/WordPress/gutenberg/pull/74711), for issue [#52091](https://github.com/WordPress/gutenberg/issues/52091)). It was closed because Core has left this to plugins so far, and the issue had little feedback. This plugin is that proposal, kept as small as something Core could ship. If you use it, say so on the issue.
 
+= Why isn't it in the plugin directory? =
+
+The WordPress.org directory no longer accepts new plugins that let you add arbitrary JavaScript or CSS, so Head Code is only available on GitHub. The Plugins Team would only consider a version limited to metadata such as verification tags, which would leave out analytics scripts. The [update on #52091](https://github.com/WordPress/gutenberg/issues/52091#issuecomment-7561573745) explains more.
+
 == Installation ==
 
 1. Install and activate the plugin.
