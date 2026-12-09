@@ -31,9 +31,10 @@ The WordPress.org directory no longer accepts new plugins that let you add arbit
 
 == Installation ==
 
-1. Install and activate the plugin.
-2. Go to **Settings › General**.
-3. Paste your code in **Head code** and click **Save Changes**.
+1. Download `head-code.zip` from the [latest release](https://github.com/JosVelasco/head-code/releases/latest).
+2. Go to **Plugins › Add New Plugin › Upload Plugin**, choose the zip, then install and activate it.
+3. Go to **Settings › General**.
+4. Paste your code in **Head code** and click **Save Changes**.
 
 == Frequently Asked Questions ==
 
